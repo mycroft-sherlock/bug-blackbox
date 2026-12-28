@@ -1,0 +1,11 @@
+# Manual browser integration acceptance checklist
+- Load unpacked into Chrome or Edge. Confirm no all-sites permission request.
+- Start recording the fixture and close the popup. Verify REC badge.
+- Type a unique dummy secret in the input, blur it, then trigger each button.
+- Reopen and stop. Expect START, CHANGE, CLICK, ERROR, REJECTION, CONSOLE-ERROR, ROUTE, and STOP; no literal input string or URL query.
+- Edit summary, expected and actual; close/reopen the popup and verify the draft persists. Edit preview manually; copy and download Markdown; verify contents.
+- Start a new recording (requires confirmation); refresh, then click a fixture button after load. Expect GAP and NAVIGATION markers, followed by click.
+- Navigate to a different origin: recording stops and badge clears.
+- Start again; close the tab; recording stops. Clear the report; no data remains.
+- Check restricted page handling (chrome://extensions). Failure should be readable, with no REC badge.
+- Keep recording for 15 minutes without interaction: recording stops and badge clears.

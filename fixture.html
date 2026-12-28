@@ -1,0 +1,13 @@
+<!doctype html><meta charset="utf-8"><title>Blackbox demo fixture</title>
+<h1>Bug Blackbox local smoke test</h1>
+<label>Dummy value (never use a real secret): <input id="dummy" type="text"></label>
+<button id="error">Throw error</button>
+<button id="reject">Reject promise</button>
+<button id="console">Console error</button>
+<button id="route">Change route</button>
+<script>
+document.querySelector('#error').onclick=()=>{throw new Error('Fixture: unexpected error password=demo-secret');};
+document.querySelector('#reject').onclick=()=>Promise.reject(new Error('Fixture: rejected promise'));
+document.querySelector('#console').onclick=()=>console.error('Fixture console error https://localhost/test?secret=demo', {dummy:'do not serialize'});
+document.querySelector('#route').onclick=()=>history.pushState({},'',location.pathname+'?private=demo#section');
+</script>

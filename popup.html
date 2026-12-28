@@ -1,0 +1,10 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Bug Blackbox</title><link rel="stylesheet" href="popup.css"></head><body>
+<header><span class="logo">◉</span><div><small>BUG BLACKBOX / v0.1</small><h1>Bug 黑匣子</h1></div><span class="pill" id="status">待录制</span></header>
+<main>
+<section class="hero"><div class="eyebrow">REPRODUCE • REVIEW • SHARE</div><p>下一次遇到 Bug，<br>别只发一张截图。</p><div class="stats"><div><b id="count">0</b><small>记录事件</small></div><div><b id="errors">0</b><small>报错</small></div><div><b id="duration">00:00</b><small>时长</small></div></div><button class="primary" id="start">● 开始录制当前网页</button><button class="danger" id="stop" hidden>■ 停止并生成报告</button></section>
+<p id="message" role="status" aria-live="polite"></p>
+<section id="recording" hidden><label for="note">添加时间点备注（可选）</label><div class="row"><input id="note" placeholder="例如：点提交后没反应" maxlength="500"><button id="addNote">添加</button></div></section>
+<section id="results" hidden>
+<h2>复现报告 <span>可先检查再分享</span></h2><label for="summary">摘要</label><input id="summary" placeholder="标题 / 发生了什么" maxlength="500"><label for="expected">预期结果</label><input id="expected" placeholder="应该发生什么" maxlength="500"><label for="actual">实际结果</label><input id="actual" placeholder="实际发生了什么" maxlength="500">
+<label for="preview">报告预览（可编辑）</label><textarea id="preview" rows="6" spellcheck="false"></textarea><div class="row"><button class="primary" id="copy">复制 Markdown</button><button id="download">下载 .md</button></div><button class="text" id="clear">清空当前记录</button></section>
+</main><footer>仅本地浏览器会话 · 不记录输入值、页面正文、URL 查询参数 · 报错仍可能含敏感信息，分享前请检查。</footer><script type="module" src="popup.js"></script></body></html>

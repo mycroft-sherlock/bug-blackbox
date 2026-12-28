@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Bug Blackbox · Bug 黑匣子",
+  "version": "0.1.0",
+  "description": "Record a reproducible bug timeline on demand. Local-only, no typed values.",
+  "permissions": ["activeTab", "scripting", "storage", "alarms"],
+  "background": { "service_worker": "worker.js", "type": "module" },
+  "action": { "default_popup": "popup.html", "default_title": "Bug Blackbox", "default_icon": { "16": "icon-16.png", "32": "icon-32.png" } },
+  "icons": { "16": "icon-16.png", "32": "icon-32.png", "48": "icon-48.png", "128": "icon-128.png" }
+}
